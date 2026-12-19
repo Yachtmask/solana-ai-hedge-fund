@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+httpx
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+pytest
