@@ -1,10 +1,6 @@
 fastapi
 uvicorn
-pydantic
-python-dotenv
 httpx
-pandas
-numpy
-sqlalchemy
-psycopg2-binary
+python-dotenv
+pydantic
 pytest
